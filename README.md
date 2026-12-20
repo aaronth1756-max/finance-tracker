@@ -172,3 +172,18 @@ The application incorporates:
 - Multi-currency support.
 
 ## 👨‍💻 Author
+
+Aaron Thomas
+
+Computer Science & Engineering Student
+Cochin University of Science and Technology (CUSAT)
+
+GitHub: @aaronth1756-max
+
+LinkedIn: Aaron Thomas
+
+Email: aaronth1756@gmail.com
+
+<p align="center">
+  ⭐ If you find this project interesting, consider giving it a star!
+</p>
