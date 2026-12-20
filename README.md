@@ -4,7 +4,7 @@ A secure personal finance management web application built using PHP, MySQL, HTM
 
 ## 🚀 Live Demo
 
-https://finance-tracker-production-a2ff.up.railway.app
+[Open Personal Finance Tracker](https://finance-tracker.ethiodeploy.app/)
 
 ---
 
