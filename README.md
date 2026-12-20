@@ -8,16 +8,7 @@ A secure personal finance management web application built using PHP, MySQL, HTM
 
 ---
 
-## 🔑 Demo Account
 
-Email:
-1@gmail.com
-Password:
-123
-
-
-
----
 
 ## ✨ Features
 
