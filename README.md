@@ -173,16 +173,16 @@ The application incorporates:
 
 ## 👨‍💻 Author
 
-Aaron Thomas
+**Aaron Thomas**
 
-Computer Science & Engineering Student
+Computer Science & Engineering Student  
 Cochin University of Science and Technology (CUSAT)
 
-GitHub: @aaronth1756-max
+- 🔗 GitHub: [Visit My GitHub Profile](https://github.com/aaronth1756-max)
+- 💼 LinkedIn: [Connect With Me](https://www.linkedin.com/in/aaron-thomas-45030a32b/)
+- 📧 Email: [aaronth1756@gmail.com](mailto:aaronth1756@gmail.com)
 
-LinkedIn: Aaron Thomas
-
-Email: aaronth1756@gmail.com
+---
 
 <p align="center">
   ⭐ If you find this project interesting, consider giving it a star!
